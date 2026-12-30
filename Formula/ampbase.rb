@@ -14,9 +14,9 @@
 class Ampbase < Formula
   desc "Universal OpAMP supervisor for telemetry, AI coding, and eBPF security agents"
   homepage "https://ampbase.io"
-  url "https://ampbase.io/releases/v0.24.0/ampbase-universal-apple-darwin.tar.gz"
-  sha256 "c07c8d3193dba2cb85cebcd9347a6c911b62d8cca2bd3c284129bab2e9c6ecc0"
-  version "0.24.0"
+  url "https://ampbase.io/releases/v0.25.0/ampbase-universal-apple-darwin.tar.gz"
+  sha256 "505f37b62c2bd5ac5479c995b9214096419b8eb8cabcba950d0165dcc1295c83"
+  version "0.25.0"
   license "LicenseRef-Ampbase-CSA"
 
   # One universal binary, Intel and Apple Silicon. Linux installs via
